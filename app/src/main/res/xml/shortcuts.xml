@@ -1,0 +1,17 @@
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut android:shortcutId="shuffle" android:enabled="true" android:icon="@drawable/sc_shuffle"
+        android:shortcutShortLabel="@string/sc_shuffle_short" android:shortcutLongLabel="@string/sc_shuffle_long">
+        <intent android:action="net.derekmacdonald.whipsmart.SHUFFLE"
+            android:targetPackage="net.derekmacdonald.whipsmart" android:targetClass="net.derekmacdonald.whipsmart.MainActivity" />
+    </shortcut>
+    <shortcut android:shortcutId="favs" android:enabled="true" android:icon="@drawable/sc_heart"
+        android:shortcutShortLabel="@string/sc_favs_short" android:shortcutLongLabel="@string/sc_favs_long">
+        <intent android:action="net.derekmacdonald.whipsmart.FAVS"
+            android:targetPackage="net.derekmacdonald.whipsmart" android:targetClass="net.derekmacdonald.whipsmart.MainActivity" />
+    </shortcut>
+    <shortcut android:shortcutId="resume" android:enabled="true" android:icon="@drawable/sc_play"
+        android:shortcutShortLabel="@string/sc_resume_short" android:shortcutLongLabel="@string/sc_resume_long">
+        <intent android:action="net.derekmacdonald.whipsmart.RESUME"
+            android:targetPackage="net.derekmacdonald.whipsmart" android:targetClass="net.derekmacdonald.whipsmart.MainActivity" />
+    </shortcut>
+</shortcuts>

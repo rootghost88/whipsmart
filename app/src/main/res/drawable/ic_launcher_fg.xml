@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Whipsmart launcher foreground: our own pixel llama (inside the 66dp safe zone) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#E3B94F" android:pathData="M58.4,32.0h4.45v4.45h-4.45zM67.2,32.0h4.45v4.45h-4.45zM58.4,36.4h13.25v4.45h-13.25zM58.4,40.8h4.45v4.45h-4.45zM67.2,40.8h8.85v4.45h-8.85zM58.4,45.2h8.85v4.45h-8.85zM58.4,49.6h8.85v4.45h-8.85zM32.0,54.0h30.85v4.45h-30.85zM32.0,58.4h30.85v4.45h-30.85zM36.4,62.8h26.45v4.45h-26.45zM36.4,67.2h8.85v4.45h-8.85zM54.0,67.2h8.85v4.45h-8.85zM36.4,71.6h8.85v4.45h-8.85zM54.0,71.6h8.85v4.45h-8.85z" />
+</vector>

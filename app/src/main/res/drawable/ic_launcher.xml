@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Whipsmart icon: dark chrome tile with a green spectrum -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#1B1E26" android:pathData="M18,14h72a8,8 0,0 1,8 8v64a8,8 0,0 1,-8 8h-72a8,8 0,0 1,-8 -8v-64a8,8 0,0 1,8 -8z" />
+    <path android:fillColor="#000000" android:pathData="M22,26h64v48h-64z" />
+    <path android:fillColor="#3CF03C" android:pathData="M27,62h6v8h-6zM36,52h6v18h-6zM45,40h6v30h-6zM54,46h6v24h-6zM63,34h6v36h-6zM72,50h6v20h-6z" />
+    <path android:fillColor="#E8E84A" android:pathData="M45,36h6v3h-6zM63,30h6v3h-6z" />
+    <path android:fillColor="#FF8A1F" android:pathData="M53,80h2v10h-2z" />
+    <path android:fillColor="#4A5266" android:pathData="M22,80h24v6h-24zM62,80h24v6h-24z" />
+</vector>
